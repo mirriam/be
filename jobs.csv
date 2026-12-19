@@ -1007,3 +1007,80 @@ Telefoonnummer | Numéro de téléphone :
 Phone: +32 (0)2 787 57 11",https://be.linkedin.com/jobs/view/azure-engineer-nl-at-smals-4495514672,2027-03-19,"€3,000.00
  -
  €4,500.00"
+IT Team Lead,Full-time,Master's Degree,,"Mechelen, Flemish Region, Belgium",Computer and Network Security,2026-12-14,2027-03-19,"°°WHO WE ARE°°Approach Cyber is a trusted cyber resilience partner supporting organisations across Belgium. We provide 360-degree solutions to strengthen our clients’ cyber resilience: anticipate, prevent, protect, detect, respond, and recover. We are committed to delivering top-tier services, including advisory and audit, training and awareness, security technology integration, and software development. Approach is also a recognised Managed Security Service Provider (MSSP) thanks to our Security Operations Centre (SOC). With over 100 experts based in Belgium, Approach Cyber draws on 25 years of experience and thousands of successfully delivered projects across multiple industries. We are recognised for our expertise, our human approach, and our pragmatic execution. We don’t just advise; we build, operate and continuously improve. Local. Complete. Pragmatic. In this context, we are looking for a hands-on IT Team Leadto take charge of our IT department and the platforms our teams build on.°°YOUR ROLE°°As IT Team Lead, you are the hands-on technical lead of our IT department, a team of three including yourself. Together you run our internal IT and digital workplace, and the open-source private cloud on which our R&D teams build and run their services, plus a limited footprint in Microsoft Azure and Google Cloud. The split of responsibilities is clear: IT owns the platform; R&D owns the applications that run on it. Around 70% of your time goes to engineering and projects, and 30% to leading the team, planning and budget. You report to the CTO and work for both our Mechelen and Mont-Saint-Guibert offices.°°YOUR KEY RESPONSABILITIES°°Engineer and run the platform.
+
+• Design, build and operate our private cloud on open-source technology: Open Shift, Kubernetes, Git-driven CI/CD and Git Ops
+
+• Give our R&D teams a secure and reliable platform to deploy on: application onboarding, standard pipelines, capacity planning and lifecycle management
+
+• Embed Dev Sec Ops practices: infrastructure as code, patch and vulnerability management, secrets management, logging and monitoring
+
+• Manage our Microsoft Azure and Google Cloud environments
+
+• Maintain and regularly test backup, disaster recovery and business continuity arrangements
+
+• Organise the team’s on-call rotation and take part in it Lead the team
+
+• Lead and coach two IT engineers: set priorities, share the work and make sure knowledge is documented
+
+• Organise daily operations: service desk, onboarding and offboarding, change and incident management
+
+• Define service levels for your internal customers and report on them Drive projects
+
+• Lead the migration of applications from public cloud to our private cloud
+
+• Harmonise tools and processes across the departments and entities of the group
+
+• Improve identity and access management: single sign-on, strong authentication and role based access
+
+• Own the IT budget, from preparation through monitoring to optimisation (licences, hardware, cloud consumption, vendor contracts), and negotiate with suppliers; the CTO gives final approval
+
+• Implement and maintain ISO 27001 and NIS 2 controls for the internal IT estate, together with our security and compliance colleagues°°PROFILE°°Must have
+
+• At leasteight years of experiencein IT infrastructure, system engineering or platform operations, including at leasttwo yearsleading a small team or technical projects
+
+• Strong hands-on Linux skills and production experience with containers and Kubernetes
+
+• Practical experience with Git-based workflows, CI/CD and infrastructure as code (for example Ansible, Terraform, Helm, Argo CD or Flux)
+
+• A good grasp of networking, identity (LDAP, OIDC, SAML) and security fundamentals
+
+• A track record of delivering IT projects end to end: scoping, planning, budget, stakeholder communication and change management
+
+• Experience with workplace IT: Google Workspaceand/or Microsoft 365, endpoint management and ITSM tooling
+
+• Confidence with budgets: forecasting, licence management and cost optimisation Nice to have
+
+• Red Hat Open Shift administration experience
+
+• Experience moving workloads from public to private cloud, or consolidating IT after a merger
+
+• Hands-on experience implementing ISO 27001 or NIS 2 controls
+
+• Certifications such as RHCSA/RHCE, Red Hat Open Shift, CKA, ITIL 4 or PRINCE 2
+
+• BE/EU Secret clearance, or willingness to obtain it Who you are
+
+• A hands-on leader who leads by example and coaches rather than controls
+
+• Pragmatic and structured, comfortable switching between the keyboard and the plan
+
+• Clear with engineers and management alike
+
+• Someone who takes ownership when things break
+
+• Finally, we would like you to become anambassadorfor theprofessional valuesthat are at the heart of our philosophy: TOP-NOTCH
+
+• HUMAN-CENTRIC
+
+• NO-NONSENSELanguages
+
+• English: fluent, required
+
+• French and/or Dutch: a strong plus; trilingual is ideal°°OUR OFFER°°Join a 100% Belgian owned, dynamic and fast-growing companyin a booming sector. Participate in the development of the company as a co-creator of innovative solutions. Develop your career path and addtop-level trainings and certificationsto your CV. Apermanent contractwith an attractive salary package; composed of afixed gross salaryand a full range ofextra-legal advantages: Company car or Mobility budget you can use for other green or shared mobility initiatives or housing costs. Competitive group insurance including pension fund, death, and disability coverage. Attractive complementary insurances for non-work-related accident and loss of salary in case of sickness, company fully supported contribution (hospitalisation and outpatient care). 32 days holiday/year (on a full-time equivalent basis). Flexible home working policy (2, 5 days/week minimum at office). Other fringe benefits (meal vouchers, eco vouchers, bike lease, …)Enjoy some fun company events and exclusive team experiences. Contribute to a safer, fairer world for data subjects and citizens, ensure the serenity of great businesses and essential public institutions. Live your values daily in a dynamic, fun and multicultural working environment.°°INTERESTED?°°Don't wait, send us your CV and application tojobs@approach-cyber. com. Join us in our commitment to ensuring cyber serenity and contributing to a safer digital world.",https://www.approach-cyber.com/join-us/,https://be.linkedin.com/company/approach-cyber,Approach Cyber,https://www.approach-cyber.com/wp-content/uploads/2024/06/Approach-Cyber-Horizontal-Logo-White.webp,Computer and Network Security,2001,Privately Held,https://www.approach-cyber.com,Mont-Saint-Guibert,"Approach Cyber is a trusted cyber resilience partner supporting organizations across Belgium and Switzerland. With more than 25 years of experience, over 100 experts, and ISO 27001 and ISO 27701 certifications, we help companies face an increasingly complex digital world where threats accelerate, regulations expand, and resilience becomes essential. 
+We uniquely combine strategic advice, offensive and defensive expertise, SOC operations, and product engineering with the sovereign AXS Guard © managed security platform. 
+
+This allows us to continuously evolve our technologies based on real incidents and real operational experience, while integrating selected third-party solutions when relevant — always under our governance. 
+
+By bringing together strategic advice, adaptive security technologies, and continuous operational defense, Approach Cyber delivers end-to-end cyber resilience and true digital peace of mind. 
+We take care of your cyber resilience, so you can focus on your business — today and tomorrow.",https://be.linkedin.com/jobs/view/it-team-lead-at-approach-cyber-4501156210,2027-03-19,
