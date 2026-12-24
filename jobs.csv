@@ -2028,3 +2028,33 @@ Onze transparante aanpak is uniek in de sector. We geloven steevast in kwaliteit
 Samen ontdekken we welke hoger opgeleide profielen jouw bedrijf nodig heeft en zoeken we de perfecte match op zowel professioneel als persoonlijk vlak.",https://be.linkedin.com/jobs/view/sales-advisor-at-professionals%40work-4505405837,2027-03-24,"€42,000.00
  -
  €44,000.00"
+AI Scientist - Safety Perception,Full-time,,,"Leuven, Flemish Region, Belgium",Research Services,2026-12-18,2027-03-24,"Join Vero Tech as an AI Scientist - Safety Perceptionand become part of our community where innovation and people come first. Take on exciting technical challenges, develop your expertise and create solutions that drive progress across several industries. About The Role As an AI Scientistin Vero Tech consultancy, you work with robots that work safely alongside people in open, shared spaces. Our certified safety system uses dual-channel, non-camera sensors that form a 360° safety bubble around the robot. The next step is adding AI to it. Today our sensors can't tell a person from a trolley, a shelf or an AGV, so the robot slows down or stops for every object. New safety regulation, expected towards the end of 2027, will allow AI models to work alongside deterministic safety systems. You'll build the AI layer that makes this possible: robust classification of humans versus objects, running on the robot and used across all our form factors (industrial arms, mobile manipulators, humanoids). Key responsibilities Design, train and validate models that classify humans and object categories from point-cloud sensor data in dynamic industrial scenes Design an architecture where the AI model works alongside the deterministic dual-channel safety system, ready for certification Develop sensor-fusion pipelines across different sensor types Set the evaluation standard: no missed humans, and as few false alarms (lost cycle time) as possible Get models running in real time on embedded/edge hardware on the robot Help build our AI team from its early stage, working closely with the control, firmware and safety engineers Prototype quickly, evaluate rigorously and define metrics for perception performance What we're looking for You combine scientific depth with a practical engineering mindset and enjoy turning perception research into reliable robotic systems. You approach complex data challenges with rigor, clear communication and a strong focus on safe real-world performance. MS or Ph D in Computer Science, Robotics, Electrical Engineering, Applied Mathematics or a related field, or an equivalent industry track record Strong foundations in machine learning and computer vision, including detection, segmentation, tracking, 3 D perception and point clouds Sensor fusion and probabilistic estimation (Kalman/particle filters, multi-sensor calibration)A safety-critical approach to evaluation: you understand why recall on humans comes first and how to measure and argue it Python and Py Torch/Tensor Flow; real-time and edge deployment (quantization, optimization)Bonus: functional safety standards (e. g. ISO 13849, IEC 61508), industrial or safety-critical systems, human-motion prediction Why join us? At Vero Tech, you’re part of a real community where engineers grow and thrive together while working on cutting-edge projects in several sectors, with flexibility and true support from colleagues. We offer personalized career development tailored to your ambitions, hybrid work options, and a strong focus on learning and growth. You enjoy regular teambuilding activities in a collaborative environment, along with a broad salary package that includes a company car, monthly net allowances, a yearly bonus, insurances, meal vouchers and eco-cheques. More than just shaping technology, at Vero Tech we're shaping the future. Are you ready to shape yours? Ready to inspire? Apply nowand take the next step in your career. Let’s build the future together!",http://www.verotech.be,https://be.linkedin.com/company/verotech,VeroTech,https://media.licdn.com/dms/image/v2/C4E0BAQF1mYteM06S2Q/company-logo_200_200/company-logo_200_200/0/1673442893668/verotech_logo?e=2147483647&v=beta&t=y8G0OHmzy2x3ot_yL3fkuKoZvZA0gxmjF0N-IeitoV0,Research Services,2010,Privately Held,http://www.verotech.be,"Leuven, Vlaams-Brabant","At VeroTech, we see technology as more than just a tool. It’s a bridge to progress, transforming businesses and society alike. Our mission is to nurture exceptional tech talent, creating an environment where innovation thrives. As a fast-growing consultancy and engineering services company, we deliver personalized solutions to market-leading clients, helping them push boundaries and make a real impact through R&D. 
+
+What we do: 
+🔹 R&D Expertise: Mechatronics, Embedded Software, Data Science, Electronics, Mechanics 
+🔹 R&D Project Management: Guiding complex projects to successful outcomes 
+
+Industries we serve:
+🚗 Automotive & Rail 
+✈️ Aerospace & Defence 
+🩺 Life Science & Medical 
+🔬 Semiconductors & Electronics 
+🏭 Machinery & Industry 4.0 
+⚡ Energy & Environment 
+
+Who we’re looking for:
+We seek junior, expert, and senior consultants, as well as R&D project managers ready to lead and innovate. 
+
+Why VeroTech?
+Our strength lies in the powerful blend of knowledge, engagement, and a passion for innovation. We empower our clients by delivering expert, localized engineering solutions while fostering a community where technology and talent grow together.
+
+Our purpose & values:
+We personalize technology to meet each client’s unique needs, ensuring every project advances operational excellence and drives innovation. Guided by our core values (Vision, Excellence, Responsibility, and Openness) we create a home for technology where ideas thrive, solutions are built, and strong relationships grow. 
+
+Grow with us!
+VeroTech is expanding! We offer a dynamic environment where technology professionals can thrive. Check out our website for job openings and become part of our exciting journey. 
+
+🔍 Want to know more?
+Visit our LinkedIn Career page for insights into our culture, team, and what it means to be a VeroTech engineer. Let's shape the future together!",https://be.linkedin.com/jobs/view/ai-scientist-safety-perception-at-verotech-4495994093,2027-03-24,"$63,360.00
+ -
+ $126,720.00"
