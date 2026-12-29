@@ -32,3 +32,114 @@ Marsh works with clients around the world to help them build the confidence to t
 Follow this page for perspectives from across Marsh on the trends, challenges and opportunities shaping business today.",https://be.linkedin.com/jobs/view/client-advisor-m-f-marine-at-marsh-4482728201,2027-03-29,"€60,000.00
  -
  €80,000.00"
+AI Engineer,Full-time,Master's Degree,,Ghent Metropolitan Area,IT Services and IT Consulting,2026-07-13,2027-03-29,"About us We're an independent European digital product studio with a strong track record of delivering market-defining strategies and products for enterprises and governments. With about 200 talented people across three countries, premium AI capabilities and a diverse portfolio of international clients, we define, design and ship high-quality digital products, strategies and software. From global cloud-based platforms and large-scale apps to medical devices, banking software and augmented reality experiences. In a nutshell: if it lives and breathes digital, it’s what we do best. Become a part of our team At In The Pocket, you join a multidisciplinary team of designers, engineers, strategists and data specialists who care about the work as much as the people they work with. We work in small, autonomous teams that stay close to our clients and their users, and we give everyone the space to take ownership, speak up and grow. You’ll learn from colleagues across our studios, ship products that reach thousands or even millions of people and help shape what digital can do for leading organisations in Europe. What you’ll do We are looking for an AI Engineer to join In The Pocket. Foundation models have made a lot of things possible that weren't possible a few years ago. Your mission as an AI Engineer is to harness that power and turn it into a capable, reliable and trustworthy product that makes people happy and businesses grow. Design and build AI-powered features on top of foundation models: agents, multimodal retrieval systems, assistants, document analysis, advanced search capabilities. Guide concepts all the way from early idea, to prototype, to production deployment. Build evaluation into the work from the start, proving a system works instead of hoping it does. Facilitate important design decisions such as when a human needs to stay in the loop or when a step can run unsupervised. Design for security and data protection from day one, especially in regulated environments. Work directly with clients: understand what they actually need, ask the awkward questions early, turn a vague ambition into something concrete. Share what you learn with the rest of the AI practice, whether that's a demo, an internal session or a written-up experiment, and pick up what your colleagues have learnt. Who you are You’re a passionate engineer that wants to create elegant solutions for complex problems. You either have a Master's in Computer Science, AI or a related field, or you have a proven track record as an AI engineer. You have a deep knowledge of and hands-on experience with designing, creating and operating LLM-based solutions. You understand the capabilities, limitations and risks of using large language models, and you know how to build a reliable product on top of them (prompt engineering, context engineering, harness engineering,…). You have a deep understanding of concepts such as agents and tools, and you have experience with important industry standards such as MCP, agentskills, A 2 A. You have experience with retrieval and reranking, embeddings, chunking strategies and vector databases. You’re well aware of common software engineering best practices (CI/CD, automated testing, infrastructure as code,…), and you apply them naturally. You know what secure software looks like and you apply the same standard to AI-generated code as to your own. Familiar with OWASP, and aware of the risks that are specific to LLM systems (prompt injection, data leaking through retrieval, permissions that are too broad). Pragmatic. You are comfortable choosing a simple solution that ships over an elegant one that doesn't, and you can explain the trade-off you made. You work with AI-native tooling and have opinions about it: coding agents, sandboxed execution, MCP, skills and subagents. You enjoy explaining what you know, to colleagues and to clients, rather than keeping it to yourself. You can explain a technical trade-off to someone who isn't technical. You’re fluent in English, and proficient in Dutch or French. What we offer Joining In The Pocket means becoming part of a team that shapes the future of our clients’ businesses across Europe. Here’s what you can look forward to: You’ll start with a permanent contract in a role that comes with responsibility and the opportunity to make a real impact from day one. We offer a competitive salary that reflects your experience and the value you bring. Our benefits package has you covered with hospitalisation and group insurance, meal vouchers, a phone subscription, and more. You’ll have a mobility budget that lets you decide how to get around, your way. Life at In The Pocket isn’t just about work, we host team events throughout the year to celebrate, connect, and have fun together. Learning never stops here, so after six months, you’ll receive a dedicated learning and development budget to keep growing your skills and exploring new horizons. At In The Pocket, we use artificial intelligence to support not replace human judgment. AI can assist our Talent Acquisition processes by helping to pre-screen applications, analyze and summarize CV's and and identify skills gaps. Human oversight is always applied when inviting candidates to interviews. Our Talent Acquisition team reviews AI-supported insights and make the final decision to ensure relevance, fairness, and thoughtful consideration of each candidate’s unique profile. Human managers always make the final hiring decisions to ensure fairness, context, and accountability. AI is a tool to support people not a substitute for human responsibility.",,https://be.linkedin.com/company/in-the-pocket,In The Pocket,https://cdn.prod.website-files.com/615426c4bb392115c8da79fb/6157120895cf2dd74a8ad9c0_glyph-white.svg,IT Services and IT Consulting,2010,Privately Held,http://www.inthepocket.com,GENT,"In The Pocket is a place for passionate and skilled people to create the best digital products. We have a laserfocus on making users happy and businesses grow. 
+
+In The Pocket represents a new generation of digital services. We are a complete delivery organisation that designs and builds digital products and platforms from end to end. We support your digital roadmap in the areas of ML, Strategy, Architecture, Software Engineering and UX.
+
+With a talented in-house team of over 200 strategists, designers and engineers, we possess every skill to help you ensure a bright digital future.
+
+Some of our clients include TP Vision, Multipharma, ENGIE, SD Worx, itsme, Payconiq by Bancontact, Melexis, Atlas Copco, Pro League, Barco, KBC, Colruyt, Argenta, Proximus Doktr, and BMW.",https://be.linkedin.com/jobs/view/ai-engineer-at-in-the-pocket-4454993767,2027-03-29,"€4,000.00
+ -
+ €6,500.00"
+Senior Staff Analog Mixed-Signal Engineer,Full-time,,6 - 10 Years,"Heverlee, Flemish Region, Belgium",Engineering Services,2026-12-02,2027-03-29,"Analog-Mixed Signal design expert responsible for the architecture and implementation of high-performance analog modules in a mixed-signal ASIC. Extensive industrial experience in the analog and mixed-signal design.
+
+• 8+ years experience with responsibilities in handling complete mixed-signal ASIC developments
+
+• Solid knowledge of Analog circuit design in the PMIC domain: design of voltage/current references, amplifiers, comparators, filters, temperature and voltage sensors, oscillators, voltage clamps.
+
+• Solid knowledge of high speed analog design: PLL, DLL
+
+• High voltage BCD expertise
+
+• Select components considering voltage, current, speed, and thermal factors.
+
+• Mitigate noise and EMI in analog circuits.
+
+• Ensure compliance with industry standards and regulations, such as EMI/EMC and safety. Mandatory competencies
+
+• Language: Fluency in English, both written and spoken.
+
+• Excellent critical thinking and problem-solving skills.
+
+• Able to work in a global team.
+
+• Fluent in the use of Virtuoso schematic editor, ADE Maestro (Assembler & Explorer)
+
+• Able to do high-level system definition and derive block-level specification, based on the optimal performance trade-offs.
+
+• Able to quickly take ownership of already designed circuits (potentially in a different technology) and redesign them in an independent fashion, even if those topologies are out of the comfort zone. Able to apply general analog design concepts to any circuit.
+
+• Able to design various analog circuits from scratch based on a given set of specifications.
+
+• Able to support the verification team in debugging measurement and/or yield issues.
+
+• You have the drive to share your knowledge and look across teams to improve overall quality and execution.
+
+• Able to set layout constraints and verify layouts are meeting the desired quality. Key responsibilities
+
+• Contribute to the successful realization of a project as part of a design team.
+
+• Autonomously derive best suitable topologies and specifications to meet customer requirements
+
+• Support other design engineers in handling complex design issues.
+
+• Achieve the successful realization of the layout in close collaboration with the layout team.
+
+• Share design experiences with co-developers and/or other designers.
+
+• Support the project leader in the definition phase and during the design phase as a technical lead.
+
+• Lead teams, set priorities, timelines, and meet milestones.
+
+• Perform high-level system verifications and support the Verification engineer in debugging.
+
+• Collaborate across teams for seamless integration of analog and digital components Role impact
+
+• This position has a visible impact on the organization, across projects and value creation for its customers
+
+• Shape the technical direction and set standards for the entire analog domain in the organization Quality
+
+• Commit to complying with the requriements of the internal Quality Management System
+
+• Contribute to improving the effectiveness of the QMS. Report to
+
+• Local analog design team leader
+
+• Project leader",,https://in.linkedin.com/company/cyient,Cyient,https://media.licdn.com/dms/image/v2/D4D0BAQF8NfqKfg3agw/company-logo_200_200/B4DaAzb80SI8AE-/0/1787569360545/cyient_logo?e=2147483647&v=beta&t=3CnXw5CY18fLoZxZvemjS6ez2ldylomXNj9ZZbiYyrI,Engineering Services,1991,Public Company,https://www.cyient.com,"Hyderabad, TS","Cyient is a global lifecycle engineering services company powering mission-critical industries from design to aftermarket across products, plants, and networks. With 300+ customers and 19,000+ associates across 30+ countries, we combine human expertise, deep domain knowledge, and AI to deliver intelligent engineering for every lifecycle across Aerospace and Rail, Automotive and Mobility, Connectivity, Energy, Healthcare, Mining, Utilities, and beyond. 
+
+Nothing less is our promise to deliver exemplary outcomes, every time.",https://be.linkedin.com/jobs/view/senior-staff-analog-mixed-signal-engineer-at-cyient-4437277593,2027-03-29,"$160,000.00
+ -
+ $190,000.00"
+Cloud Software Developer Antwerpen,Full-time,Bachelor's Degree,,"Antwerp, Flemish Region, Belgium",Software Development,2026-12-11,2027-03-29,"Bouw mee aan software die de zorg van morgen mee vormgeeft. Als Cloud Software Developer werk je mee aan Zorgplatform, onze Saa S-oplossing die samenwerking en veilige gegevensuitwisseling binnen de zorg mogelijk maakt. Je bouwt mee aan een platform dat zorgverleners en patiënten helpt om vlot en veilig informatie uit te wisselen. Dat doe je met moderne Microsoft-technologie. Klinkt dat als iets voor jou? Lees dan zeker verder! Wat ga je doen? Je werkt mee aan de verdere ontwikkeling van Zorgplatform: een veilig API-platform op basis van open standaarden. Het platform ondersteunt de samenwerking tussen zorginstellingen en maakt het mogelijk om op een veilige manier gegevens uit te wisselen met patiënten. Je gaat aan de slag met (inter)nationale initiatieven en standaarden die ervoor zorgen dat verschillende zorgsystemen vlot met elkaar kunnen communiceren. We ontwikkelen voornamelijk in Cen . NET 10 en vinden het belangrijk om onze technologie voortdurend up-to-date te houden. Concreet werk je bijvoorbeeld aan integraties met andere systemen op basis van het Twiin-afsprakenstelsel, koppelingen met de toestemmingsvoorziening Mitz of software die voldoet aan (inter)nationale kwalificaties, zoals Med Mij. Zo help je mee aan toepassingen die patiëntverwijzingen ondersteunen, zorgverleners toelaten om elkaars patiëntendossiers te consulteren en patiënten hun gezondheidsgegevens veilig laten delen met andere gekwalificeerde zorgsystemen. Een mooie technische uitdaging, met een duidelijke maatschappelijke meerwaarde! Jouw team Je komt terecht in een ervaren team van een 15-tal collega's met een passie voor softwareontwikkeling. De meeste teamleden werken vanuit ons hoofdkantoor in Amsterdam. Je werkt uiteraard niet alleen met andere developers. Ook consultants maken deel uit van het team. Zij staan in contact met klanten en ondersteunen jullie bij de verdere ontwikkeling van Zorgplatform. Daarnaast organiseren we maandelijks een Zorgplatform-dag in Amsterdam. Een ideaal moment om kennis te delen, technische uitdagingen te bespreken en samen na te denken over de verdere ontwikkeling van het platform. Hoe ziet je werkdag eruit? Je start de dag met een stand-up met je team. Je licht kort toe waar je mee bezig bent en vertelt dat je vandaag een eerste versie van je voorgestelde oplossing wil uitwerken. Na de stand-up stem je even af met een collega. Samen bekijken jullie of je aanpak technisch de juiste richting uitgaat. Met de feedback die je krijgt, ga je zelfstandig verder aan de slag. In de namiddag neem je een code review van een collega onder de loep. Je geeft feedback en denkt mee over mogelijke verbeteringen. Zo houden jullie samen de kwaliteit van de software hoog. Op het einde van de dag staat er een eerste versie van je oplossing klaar om lokaal te testen. Morgen bekijk je de testresultaten en werk je verder aan de volgende stap. Wie ben jij? Je beschikt over een afgeronde Bachelor Toegepaste IT/Applicatieontwikkeling en sterke programmeervaardigheden, bij voorkeur met Cen . NET 10. Je hebt kennis van microservices-architectuur. Je hebt oog voor detail, maar verliest het grotere geheel niet uit het oog. Je wordt enthousiast van nieuwe technologieën en blijft graag bij met de nieuwste ontwikkelingen. Kennis van RESTful API's en Entity Framework is mooi meegenomen. Je werkt graag zelfstandig, maar vindt het minstens even belangrijk om samen met collega's tot een goed resultaat te komen. Wat bieden wij? Bij Chip Soft kom je terecht in een internationaal familiebedrijf met een informele werksfeer. We hebben een modern en goed bereikbaar kantoor bij Post X in Berchem. Aan de start van je carrière krijg je een buddy toegewezen en doorloop je een uitgebreid inwerktraject, waarna je vrijheid en ownership krijgt in het uitvoeren van je werkzaamheden. Verder Bieden Wij Een aantrekkelijk salarispakket aangevuld met maaltijdcheques, ecocheques, hospitalisatieverzekering en groepsverzekering Bedrijfswagen + tankkaart Fietsleaseplan Cafetariaplan Een goede work-life-balance: de 20 wettelijke verlofdagen vullen we aan met 12 ADV-dagen Uitgebreide opleidingsmogelijkheden: jaarlijks persoonlijk opleidingsbudget en interne opleidingen via de Chip Soft Academy Fitnessabonnement (Trigger X).",,https://nl.linkedin.com/company/chipsoft,ChipSoft Nederland,https://www.chipsoft.com/nl-NL/img/Logo ChipSoft-white.svg,Software Development,,Particuliere onderneming,https://www.chipsoft.com/nl-NL/,40 jaar digitale zorginnovatie Meer over 40 jaar ChipSoft AI geïntegreerd,"Bij ChipSoft werken we iedere dag met meer dan duizend bevlogen professionals in Amsterdam, Heerenveen, Hoogeveen en Antwerpen aan onze missie 'Samen naar betere zorg'. Al bijna 40 jaar te bouwen wij aan slimme en innovatieve ICT-oplossingen voor zorginstellingen. Dit doen we samen met zorgprofessionals en aanbieders van andere digitale zorgapplicaties. Ons doel? Er samen voor zorgen dat zorgverleners op een veilige, efficiënte en gebruiksvriendelijke manier worden ondersteund, zodat zij op het juiste moment de juiste patiëntenzorg kunnen leveren.
+
+Onze aanpak draait om zes pijlers, met de patiënt altijd op de eerste plaats:
+1. Kwaliteit & (patiënt)veiligheid
+2. Digitale gegevensuitwisseling & samenwerking
+3. Registratielastvermindering & gebruiksvriendelijkheid
+4. Patiëntparticipatie
+5. Datagedreven zorg 
+6. Mobiele ondersteuning
+
+Bent u benieuwd hoe HiX uw zorginstelling kan ondersteunen? Neem dan contact met ons op via communicatie@chipsoft.com.",https://be.linkedin.com/jobs/view/cloud-software-developer-antwerpen-at-chipsoft-nederland-4489155898,2027-03-29,"€4,641.00
+ -
+ €7,231.00"
+Solution Architect Java - FR,Full-time,,,"Brussels, Brussels Region, Belgium",IT Services and IT Consulting,2026-12-09,2027-03-29,"Description de la fonction En tant que Solution Architect, vous êtes responsable de l'élaboration et de surveiller les concepts architecturaux, fonctionnels et techniques. Vous établissez et actualisez des plans architecturaux, tout en mettant le Re Use au centre de vos actions. Vous définissez les normes de développement et le cadre technique général. Vous participez au développement d'une vision architecturale stratégique pour l'informatique et collaborez étroitement avec l’Enterprise Architect. Vous travaillez de manière globale sur diverses applications et projets, en veillant à ce que les règles de gouvernance informatique pour le développement de logiciels soient intégrées de manière optimale dans les équipes de projet. Vous conseillez les chefs de projet, les analystes et les architectes, et vous jouez le rôle de coach pour les développeurs Java. Vous participez aux réunions du Solution Architecture Board et donnez aux architectes un feedback sur l'architecture proposée. De même, vous soutenez les implémentations. Tous les trimestres, vous vous réunissez avec vos collègues dans la communauté des architectes pour partager les nouveaux développements. Vous aurez également l'occasion d'actualiser vos connaissances en continu grâce à des formations. Profil Vous êtes titulaire d'un diplôme universitaire et avez au moins 8 ans d'expérience en tant qu'architecte ou Lead Developer dans les domaines client/serveur et web dans l'écosystème Java et les technologies connexes telles que Java Script, Spring Boot, SQL, REST et OAuth 2. Vous avez une connaissance approfondie du component based development, ainsi que de l'architecture eventdriven et microservice pour un environnement cloud based. Vous êtes familier avec des concepts clés tels que CI/CD, Test Driven Development et Dev Ops. Vous avez une expérience approfondie des outils de modélisation tels qu’UML, Archimate, C 4 et TOGAF. Vous êtes créatif, passionné et apportez des idées innovantes. Vous avez une forte volonté d'élargir vos connaissances, d'acquérir de nouvelles perspectives et vous restez au courant des dernières tendances du marché de l'informatique. Vous avez de solides compétences en communication et aimez travailler en équipe. Vous vous exprimez de préférence en français et vous avez au moins une connaissance passive du néerlandais ou de l'anglais. Vous êtes autonome, vous prenez des initiatives et vous obtenez des résultats de qualité. Nous offrons Nous vous offrons un emploi varié, stimulant etsocialement engagévous permettant de contribuer à la réalisation de solutions informatiques ayant un impact sur la société. « ICT for society » n’est pas notre slogan par hasard. Vous recherchez un bon équilibre vie privée - vie professionnelle ? Profitez de nos horaires de travail flexibles et de notre politique detélétravail très étendue. Nous offrons de nombreusespossibilités de formationinterne et externe vous permettant de perfectionner en permanence vos compétences techniques et vos aptitudes personnelles. Nous vous proposons un salaire compétitif, complété par desavantages extralégauxtels qu'une assurance hospitalisation, un plan de pension complémentaire, des chèques-repas, des éco-chèques, etc. Les fonctions IT peuvent bénéficier d’unbudget mobilitéavec le choix d'une voiture de société et/ou le remboursement des frais de transport en commun. Sous certaines conditions, ce budget peut même être utilisé pour le paiement de votre loyer ou de votre prêt hypothécaire. Vous profitez via notre plateforme « Benefits at Work » de réductions avantageuses sur diverses marques de mode, d’électronique, diverses excursions et divers séjours de vacances…Nous menons unepolitique d'égalité des chanceset estimons notamment que l'égalité salariale est importante.",http://www.smals.be/nl/jobs,https://be.linkedin.com/company/smals,Smals,http://www.smals.be/sites/default/files/inline-images/logo-linkedin_0.svg,IT Services and IT Consulting,1939,Nonprofit,http://www.smals.be,Brussels,"Smals levert innovatieve ICT-projecten en diensten voor werk, gezin en gezondheid voor instellingen uit de sociale zekerheid en de gezondheidszorg en biedt hen een breed gamma ICT-diensten aan. ICT for society is voor Smals meer dan een slogan: we realiseren innovatieve projecten inzake e-government en e-health in België en spelen een sleutelrol in de verdere informatisering van de sociale zekerheid en de gezondheidszorg. We werken ook mee aan de ontwikkeling van de G-Cloud, de Belgische overheidscloud. 
+
+Smals réalise des projets et services ICT innovants pour le travail, la famille et la santé pour les institutions de la sécurité sociale et des soins de santé et leur propose une large gamme de services ICT. ICT for society n'est pas qu'un slogan chez Smals: nous réalisons des projets innovants dans l'e-government et l'e-health en Belgique et jouons un rôle de premier plan dans l'informatisation de la sécurité sociale et des soins de santé. Nous collaborons aussi au développement du G-Cloud, le cloud communautaire belge. 
+
+Publisher
+Smals vzw/asbl
+Fonsnylaan | Avenue Fonsny 20
+1060 Brussel | Bruxelles
+
+info@smals.be
+jobs@smals.be
+
+Ondernemingsnummer | Numéro d'entreprise: 
+BE 0406.798.006
+
+Telefoonnummer | Numéro de téléphone :
++32 (0)2 787 57 11
+Phone: +32 (0)2 787 57 11",https://be.linkedin.com/jobs/view/solution-architect-java-fr-at-smals-4466383414,2027-03-29,"€7,700.00
+ -
+ €8,800.00"
